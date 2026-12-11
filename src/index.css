@@ -1,0 +1,128 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #fff;
+  background: #06164f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible {
+  outline: 2px solid #8eaeff;
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+
+.font-display {
+  font-family: "Manrope", sans-serif;
+}
+
+.page {
+  background:
+    radial-gradient(120% 80% at 0% 0%, #0d2a8a 0%, transparent 55%),
+    linear-gradient(160deg, #081a5c 0%, #06164f 55%, #040e38 100%);
+}
+
+.glow {
+  position: absolute;
+  z-index: 0;
+  width: 36rem;
+  height: 36rem;
+  border-radius: 9999px;
+  filter: blur(110px);
+  pointer-events: none;
+}
+
+.glow-blue {
+  top: -12rem;
+  right: -10rem;
+  background: rgba(23, 76, 255, 0.28);
+}
+
+.glow-orange {
+  bottom: -16rem;
+  left: -12rem;
+  background: rgba(255, 87, 38, 0.12);
+}
+
+.glass-card {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.03));
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 30px 80px rgba(2, 8, 40, 0.45);
+  backdrop-filter: blur(14px);
+}
+
+.progress {
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+.progress span {
+  display: block;
+  width: 70%;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #1768f5, #ff6a32);
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ff6b35;
+  box-shadow: 0 0 12px rgba(255, 107, 53, 0.9);
+  animation: pulse 1.8s ease-in-out infinite;
+}
+
+.whatsapp-button {
+  background: linear-gradient(110deg, #1768f5, #1749df);
+  box-shadow: 0 14px 40px rgba(13, 67, 230, 0.35);
+  transition: box-shadow 250ms ease, background 250ms ease;
+}
+
+.whatsapp-button:hover {
+  background: linear-gradient(110deg, #2180ff, #2058f0);
+  box-shadow: 0 18px 48px rgba(13, 89, 255, 0.5);
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.78); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
